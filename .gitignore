@@ -1,0 +1,8 @@
+_workspace/
+_workspace_prev/
+output/
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+venv/

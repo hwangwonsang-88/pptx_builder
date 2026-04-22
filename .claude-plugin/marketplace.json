@@ -1,0 +1,16 @@
+{
+  "name": "pptx-builder-marketplace",
+  "owner": {
+    "name": "hwangwonsang-88",
+    "email": "",
+    "url": "https://github.com/hwangwonsang-88"
+  },
+  "plugins": [
+    {
+      "name": "pptx-builder",
+      "source": "./",
+      "description": "PPT 작성을 위한 5인 에이전트 팀 하네스. 기획·콘텐츠·디자인·빌드·검증 파이프라인으로 .pptx 파일을 생성한다.",
+      "version": "0.1.0"
+    }
+  ]
+}

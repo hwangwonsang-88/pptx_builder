@@ -1,0 +1,24 @@
+{
+  "name": "pptx-builder",
+  "description": "PPT/프레젠테이션/.pptx 자동 생성 하네스. 기획→콘텐츠→디자인→빌드→검증 5단계를 전문 에이전트 팀(planner/writer/designer/builder/reviewer)이 협업하여 python-pptx 기반 .pptx 파일을 생성한다. 'PPT 만들어줘', '발표자료 작성', '슬라이드 제작' 등의 요청에 자동 트리거된다.",
+  "version": "0.1.0",
+  "author": {
+    "name": "hwangwonsang-88",
+    "url": "https://github.com/hwangwonsang-88"
+  },
+  "homepage": "https://github.com/hwangwonsang-88/pptx_builder",
+  "repository": "https://github.com/hwangwonsang-88/pptx_builder",
+  "license": "MIT",
+  "keywords": [
+    "ppt",
+    "powerpoint",
+    "pptx",
+    "presentation",
+    "slides",
+    "claude-code",
+    "claude-code-plugin",
+    "agent-team",
+    "python-pptx",
+    "multi-agent"
+  ]
+}
